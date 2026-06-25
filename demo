@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Card</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+     <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.menu-card{
+    width:400px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.menu-card h1{
+    text-align:center;
+    color:#d35400;
+    margin-bottom:20px;
+}
+
+.menu-section{
+    margin-bottom:20px;
+}
+
+.menu-section h2{
+    color:#333;
+    border-bottom:2px solid #d35400;
+    padding-bottom:5px;
+    margin-bottom:10px;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+    border-bottom:1px dashed #ccc;
+}
+
+.item:last-child{
+    border-bottom:none;
+}
+
+.item span:last-child{
+    font-weight:bold;
+    color:#d35400;
+}
+     </style>
+</head>
+<body>
+
+<div class="menu-card">
+    <h1>🍽 Restaurant Menu</h1>
+
+    <div class="menu-section">
+        <h2>Starters</h2>
+        <div class="item">
+            <span>Veg Spring Roll</span>
+            <span>₹120</span>
+        </div>
+        <div class="item">
+            <span>Paneer Tikka</span>
+            <span>₹180</span>
+        </div>
+        <div class="item">
+            <span>French Fries</span>
+            <span>₹100</span>
+        </div>
+    </div>
+
+    <div class="menu-section">
+        <h2>Main Course</h2>
+        <div class="item">
+            <span>Butter Naan</span>
+            <span>₹40</span>
+        </div>
+        <div class="item">
+            <span>Paneer Butter Masala</span>
+            <span>₹220</span>
+        </div>
+        <div class="item">
+            <span>Veg Biryani</span>
+            <span>₹200</span>
+        </div>
+    </div>
+
+    <div class="menu-section">
+        <h2>Desserts</h2>
+        <div class="item">
+            <span>Ice Cream</span>
+            <span>₹90</span>
+        </div>
+        <div class="item">
+            <span>Gulab Jamun</span>
+            <span>₹80</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
